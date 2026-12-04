@@ -1,0 +1,12 @@
+# Hasil kompilasi
+out/
+*.class
+
+# File sementara / cadangan yang dibuat aplikasi
+data/*.tmp
+data/*.bak
+
+# IDE
+.idea/
+.vscode/
+*.iml

@@ -1,0 +1,7 @@
+id,title,genre,platform,releaseYear,rating,status,portraitPath,bannerPath
+G001,Elden Ring,RPG,PC,2022,9.5,Completed,data/assets/covers/portrait/3e40e654-3dec-4c1d-a1fe-30d0abca600d.png,data/assets/covers/banner/e278839f-d1f8-486e-94c2-e8b5f9a0222d.png
+G002,Red Dead Redemption 2,Action,PC,2018,9.8,Completed,,
+G003,Cyberpunk 2077,RPG,PC,2020,9.0,Playing,,
+G004,The Witcher 3,RPG,PC,2015,9.5,Plan to Play,,data/assets/covers/banner/6c3f859f-19e6-41be-b64b-7431bd2cccdf.png
+G005,Resident Evil 4,Horror,PC,2023,9.0,Playing,,data/assets/covers/banner/1175ed2a-3fd6-48fb-a641-91720e2bd343.png
+G006,Forza Horizon 5,Racing,Xbox Series X/S,2021,8.8,Completed,,data/assets/covers/banner/47a14e55-57fc-448f-9dc6-074fecddf867.png
